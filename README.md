@@ -25,13 +25,20 @@ languages = {
         "Food": "Ounje",
         "House": "Ile",
         "Money": "Owo"
-    }
+    },
     "Tiv": {
     "Hello": "M sugh",
     "Water": "Mngu",
     "Food": "Ikyo",
     "Love": "Mhen",
     "Thank you": "M soo"
+},
+"Efik": {
+    "Hello": "M̀mọ́",
+    "Water": "Mmɔñ",
+    "Thank you": "Sosongo",
+    "Love": "Ima",
+    "Friend": "Ufan"
 }
 
 print("===== NIGERIAN LANGUAGE TRANSLATOR =====")
