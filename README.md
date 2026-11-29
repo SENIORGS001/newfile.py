@@ -6,6 +6,13 @@ languages = {
         "House": "Ulo",
         "Money": "Ego"
     },
+    "Hausa": {
+        "Hello": "Sannu",
+        "Water": "Ruwa",
+        "Food": "Abinci",
+        "House": "Gida",
+        "Money": "Kudi"
+    }, 
 
 print("===== NIGERIAN LANGUAGE TRANSLATOR =====")
 
