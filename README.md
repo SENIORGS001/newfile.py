@@ -1,3 +1,9 @@
+# BHU/26/04/09/0102 Ogunlowo Oluwateniola
+# BHU/26/04/13/0006 Abang-ojie Soglad 
+# BHU/26/10/04/0031 Audu Stephanie Zambrang
+# BHU/26/04/13/0027 Yohanna Gideon 
+# BHU/26/04/05/0110 Ezekwem Emmanuel makuochukwu
+
 languages = {
     "Igbo": {
         "Hello": "Ndewo",
